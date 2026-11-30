@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-label="Terminale animato con presentazione del profilo">
+  <title>Terminale animato</title>
+  <style>
+    text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
+      font-size: 16px;
+      fill: #c9d1d9;
+    }
+    .g { fill: #7ee787; }
+    .b { fill: #79c0ff; }
+    .o { fill: #ffa657; }
+
+    #all { animation: fade 18s linear infinite; }
+
+    .c1 { animation: k1 18s steps(8, start) infinite; }
+    .c2 { animation: k2 18s steps(47, start) infinite; }
+    .c3 { animation: k3 18s steps(15, start) infinite; }
+    .c4 { animation: k4 18s steps(44, start) infinite; }
+    .c5 { animation: k5 18s steps(19, start) infinite; }
+    .c6 { animation: k6 18s steps(22, start) infinite; }
+    .c7 { animation: k7 18s steps(28, start) infinite; }
+
+    .p8 { animation: show 18s linear infinite; }
+    .cur { animation: blink 1s steps(1) infinite; }
+
+    @keyframes fade  { 0%, 86% { opacity: 1; } 94%, 100% { opacity: 0; } }
+    @keyframes show  { 0%, 65% { opacity: 0; } 65.5%, 100% { opacity: 1; } }
+    @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+
+    @keyframes k1 { 0%, 2.78%  { width: 0; } 7.22%,  100% { width: 78.8px; } }
+    @keyframes k2 { 0%, 8.89%  { width: 0; } 16.67%, 100% { width: 453.2px; } }
+    @keyframes k3 { 0%, 20%    { width: 0; } 25.56%, 100% { width: 146px; } }
+    @keyframes k4 { 0%, 27.22% { width: 0; } 34.44%, 100% { width: 424.4px; } }
+    @keyframes k5 { 0%, 37.78% { width: 0; } 44.44%, 100% { width: 184.4px; } }
+    @keyframes k6 { 0%, 45.56% { width: 0; } 56.67%, 100% { width: 213.2px; } }
+    @keyframes k7 { 0%, 58.89% { width: 0; } 64.44%, 100% { width: 270.8px; } }
+  </style>
+
+  <defs>
+    <clipPath id="c1"><rect class="c1" x="30" y="63"  width="78.8"  height="24"/></clipPath>
+    <clipPath id="c2"><rect class="c2" x="30" y="89"  width="453.2" height="24"/></clipPath>
+    <clipPath id="c3"><rect class="c3" x="30" y="125" width="146"   height="24"/></clipPath>
+    <clipPath id="c4"><rect class="c4" x="30" y="151" width="424.4" height="24"/></clipPath>
+    <clipPath id="c5"><rect class="c5" x="30" y="187" width="184.4" height="24"/></clipPath>
+    <clipPath id="c6"><rect class="c6" x="30" y="213" width="213.2" height="24"/></clipPath>
+    <clipPath id="c7"><rect class="c7" x="30" y="239" width="270.8" height="24"/></clipPath>
+  </defs>
+
+  <!-- Finestra del terminale -->
+  <rect width="800" height="320" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M0 36V12A12 12 0 0 1 12 0H788A12 12 0 0 1 800 12V36Z" fill="#161b22"/>
+  <circle cx="28" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="50" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="72" cy="18" r="6" fill="#27c93f"/>
+  <text x="400" y="23" text-anchor="middle" style="font-size:13px;fill:#8b949e">pie@github: ~</text>
+
+  <g id="all">
+    <text x="30" y="80" textLength="76.8" lengthAdjust="spacing" clip-path="url(#c1)"><tspan class="g">$</tspan> whoami</text>
+    <text x="30" y="106" textLength="451.2" lengthAdjust="spacing" clip-path="url(#c2)">Pie · studente @ UNICAM · sviluppatore software</text>
+
+    <text x="30" y="142" textLength="144" lengthAdjust="spacing" clip-path="url(#c3)"><tspan class="g">$</tspan> cat stack.txt</text>
+    <text x="30" y="168" textLength="422.4" lengthAdjust="spacing" clip-path="url(#c4)" class="b">Java · Spring Boot · C# · .NET MAUI · Blazor</text>
+
+    <text x="30" y="204" textLength="182.4" lengthAdjust="spacing" clip-path="url(#c5)"><tspan class="g">$</tspan> ./build --awesome</text>
+    <text x="30" y="230" textLength="211.2" lengthAdjust="spacing" clip-path="url(#c6)" class="o">[####################]</text>
+    <text x="30" y="256" textLength="268.8" lengthAdjust="spacing" clip-path="url(#c7)"><tspan class="g">&gt;</tspan> Benvenuto nel mio profilo!</text>
+
+    <g class="p8">
+      <text x="30" y="282" class="g">$</text>
+      <rect class="cur" x="49.2" y="268" width="9.6" height="18" fill="#c9d1d9"/>
+    </g>
+  </g>
+</svg>
