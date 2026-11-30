@@ -2,10 +2,6 @@
   <img src="assets/terminal.svg" alt="Terminale animato" width="800" />
 </p>
 
-## About me
-
-<h3 align="center"> Computer Science @ UNICAM </h3>
-
 ## 📊 Statistics
 
 <p align="center">
