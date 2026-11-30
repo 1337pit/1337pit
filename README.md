@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" alt="Terminale animato" width="800" />
+  <img src="./ascii-profile.svg" alt="Animazione ASCII" width="100%">
 </p>
 
 ## 📊 Statistics
